@@ -1,0 +1,119 @@
+*{
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(bg.avif) no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+    padding: 40px 50px;
+    border-radius: 30px;
+    width: 500px;
+    height: 500px;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 25px;
+}
+
+.social-icons i{
+    font-size: 20px;
+    color: white;
+    background: linear-gradient(to right , red , orange);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 40px;
+    flex: 1;
+    width: 100%;
+}
+
+.form input{
+    border: none;
+    outline: none;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+    padding-bottom: 8px;
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.form input:focus{
+    border-bottom-color: #ff512f;
+}
+
+.remember-me{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.remember-me input{
+    width: auto;
+    height: auto;
+    accent-color: #ff512f;
+}
+
+.remember-me label{
+    cursor: pointer;
+    color: #333;
+}
+
+.form button{
+    border: none;
+    outline: none;
+    margin-top: auto;
+    background: linear-gradient(135deg, red, orange);
+    color: #fff;
+    padding: 14px 0;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(221, 36, 118, 0.35);
+}
+
+.form button:active{
+    transform: translateY(0);
+    box-shadow: none;
+}
